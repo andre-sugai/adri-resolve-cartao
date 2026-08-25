@@ -1,10 +1,10 @@
 import { useState, useEffect } from 'react';
-import { MapPin, Smartphone, Phone, Mail, Globe, MessageCircle, Download } from 'lucide-react';
+import { MapPin, Smartphone, Phone, Mail, Globe, MessageCircle, Download, Instagram } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { StarRating } from './StarRating';
 import { CopyButton } from './CopyButton';
 import { getRandomPhrase } from '@/data/phrases';
-import orbee360Logo from '@/assets/logo.png'; // Substituir por logo da Orbee360
+import adriResolveLogo from '@/assets/logo.png';
 import qrCodePlaceholder from '@/assets/qr-code.png';
 
 export const ReviewPage = () => {
@@ -19,15 +19,15 @@ export const ReviewPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-hero font-inter">
+    <div className="min-h-screen bg-[#FDFBF7] font-inter">
       <div className="container mx-auto px-4 py-6 max-w-md lg:max-w-2xl">
         {/* Logo Section */}
         <div className="text-center mb-8 animate-fade-in">
-          <div className="mb-6">
+          <div className="mb-6 flex justify-center">
             <img
-              src={orbee360Logo}
-              alt="Orbee360 Logo - Tour Virtual e Google Maps"
-              className="w-24 h-24 md:w-32 md:h-32 mx-auto rounded-full shadow-lg animate-scale-in"
+              src={adriResolveLogo}
+              alt="Adri Resolve"
+              className="w-64 md:w-80 h-auto mx-auto object-contain animate-scale-in"
             />
           </div>
 
@@ -37,9 +37,24 @@ export const ReviewPage = () => {
               Adriana Purcino   
             </h1>
             <p className="text-text-secondary text-sm md:text-base animate-fade-in animation-delay-200">
-              Escrevente Autorizado<br />
+              Fundadora | AdriResolve<br />
+              <br />
+              Consultoria em Serviços Corporativos e Soluções Administrativas<br />
+              <br />
+              <b>Nossos Serviços:</b>
 
-              Escrituras | Procurações | DoaçãoInventário | União estável | Ata notarialRec. de firma | Divórcio | Usucapião Autenticação | Testamento | Adjudicação
+✈️ Gestão de Viagens Corporativas
+🏨 Reservas de Hotéis e Logística de Viagens
+📋 Consultoria em Facilities
+👩‍💼 Secretariado Executivo Remoto
+👥 Recrutamento e Seleção
+📑 Emissão e Regularização de Certidões
+📄 Organização de Documentos e Processos
+🚗 Serviços de Despachante e Cartório
+📦 Cotações e Compras Corporativas
+🏢 Organização de Eventos Corporativos
+🛠️ Acompanhamento de Obras e Prestadores de Serviços
+⏰ Resolução de Demandas Administrativas para Empresas e Pessoas
             </p>
           </div>
 
@@ -58,13 +73,24 @@ export const ReviewPage = () => {
         <div className="flex flex-col gap-4 mb-8">
           {/* WhatsApp */}
           <a
-            href="https://api.whatsapp.com/send?phone=5511968436826&text=Oi%20Valerio%2C%20estou%20entrando%20em%20contato%20com%20seu%20cart%C3%A3o%20digital!"
+            href="https://api.whatsapp.com/send?phone=5511963590045&text=Oi%20Adriana%2C%20estou%20entrando%20em%20contato%20com%20seu%20cart%C3%A3o%20digital!"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 w-full h-14 bg-white text-black hover:bg-gray-50 border border-gray-200 text-base md:text-lg font-semibold px-4 rounded-xl shadow-sm transform hover:scale-[1.02] transition-all duration-300 animate-fade-in animation-delay-300"
           >
             <MessageCircle className="w-5 h-5 flex-shrink-0" />
             <span>Chame no WhatsApp</span>
+          </a>
+
+          {/* Instagram */}
+          <a
+            href="https://www.instagram.com/adriresolve"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 w-full h-14 bg-white text-black hover:bg-gray-50 border border-gray-200 text-base md:text-lg font-semibold px-4 rounded-xl shadow-sm transform hover:scale-[1.02] transition-all duration-300 animate-fade-in animation-delay-300"
+          >
+            <Instagram className="w-5 h-5 flex-shrink-0" />
+            <span>Siga no Instagram</span>
           </a>
 
           {/* Download Cartão */}
@@ -81,25 +107,16 @@ export const ReviewPage = () => {
 
           {/* Celular */}
           <a
-            href="tel:+5511968436826"
+            href="tel:+5511963590045"
             className="flex items-center justify-center gap-2 w-full h-14 bg-white text-black hover:bg-gray-50 border border-gray-200 text-base md:text-lg font-semibold px-4 rounded-xl shadow-sm transform hover:scale-[1.02] transition-all duration-300 animate-fade-in animation-delay-400"
           >
             <Smartphone className="w-5 h-5 flex-shrink-0" />
             <span>Ligue para o Celular</span>
           </a>
 
-          {/* PABX */}
-          <a
-            href="tel:+551130585100"
-            className="flex items-center justify-center gap-2 w-full h-14 bg-white text-black hover:bg-gray-50 border border-gray-200 text-base md:text-lg font-semibold px-4 rounded-xl shadow-sm transform hover:scale-[1.02] transition-all duration-300 animate-fade-in animation-delay-500"
-          >
-            <Phone className="w-5 h-5 flex-shrink-0" />
-            <span>Ligue no PABX - Ramal 146</span>
-          </a>
-
           {/* Email */}
           <a
-            href="mailto:valerio.souza@cartoriovilaolimpia.com.br"
+            href="mailto:adriresolve@gmail.com"
             className="flex items-center justify-center gap-2 w-full h-14 bg-white text-black hover:bg-gray-50 border border-gray-200 text-base md:text-lg font-semibold px-4 rounded-xl shadow-sm transform hover:scale-[1.02] transition-all duration-300 animate-fade-in animation-delay-600"
           >
             <Mail className="w-5 h-5 flex-shrink-0" />
@@ -108,7 +125,7 @@ export const ReviewPage = () => {
 
           {/* Site */}
           <a
-            href="http://www.15notas.com.br/"
+            href="#"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 w-full h-14 bg-white text-black hover:bg-gray-50 border border-gray-200 text-base md:text-lg font-semibold px-4 rounded-xl shadow-sm transform hover:scale-[1.02] transition-all duration-300 animate-fade-in animation-delay-700"
@@ -117,16 +134,6 @@ export const ReviewPage = () => {
             <span>Acesse nosso Site</span>
           </a>
 
-          {/* Endereço */}
-          <a
-            href="https://www.google.com/maps/place/15%C2%B0+Cart%C3%B3rio+De+Notas+da+Capital+%2F+SP+-+CART%C3%93RIO+VILA+OL%C3%8DMPIA/@-23.5958049,-46.6911532,17z/data=!3m1!4b1!4m6!3m5!1s0x94ce57382327c013:0x2f46a3da549370e1!8m2!3d-23.5958049!4d-46.6911532!16s%2Fg%2F11g87c40zl?entry=ttu&g_ep=EgoyMDI2MDMxNS4wIKXMDSoASAFQAw%3D%3D"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 w-full h-14 bg-white text-black hover:bg-gray-50 border border-gray-200 text-base md:text-lg font-semibold px-4 rounded-xl shadow-sm transform hover:scale-[1.02] transition-all duration-300 animate-fade-in animation-delay-700"
-          >
-            <MapPin className="w-5 h-5 flex-shrink-0" />
-            <span>Veja como Chegar</span>
-          </a>
         </div>
 
         {/* QR Code Section */}

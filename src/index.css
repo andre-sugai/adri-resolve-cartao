@@ -164,6 +164,7 @@ All colors MUST be HSL.
   body {
     margin: 0 0 160px 0;
     line-height: inherit;
+    background-color: #FDFBF7;
   }
 
   /* Animation delay utilities */
